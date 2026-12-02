@@ -25,7 +25,7 @@ jobs:
     needs: ruff
     strategy:
       matrix:
-        python-version: ["3.12", "3.13", "3.14"]
+        python-version: ["3.12", "3.13", "3.14", "3.15"]
 
     # from https://pydevtools.com/handbook/tutorial/setting-up-github-actions-with-uv/#test-across-multiple-python-versions
     steps:
